@@ -1,14 +1,14 @@
 # SteamGridDB Metadata Provider NG
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/Playnite-SteamGridDBMetadataNG?style=flat-square)](https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG/releases)
-[![Website](https://img.shields.io/badge/playnite.goover.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/Playnite-SteamGridDBMetadataNG?style=flat-square)](https://github.com/NiteForge/SteamGridDB-Metadata/releases)
+[![Website](https://img.shields.io/badge/niteforge.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://niteforge.dev)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://dsc.gg/goover)
 
 A metadata provider plugin for [Playnite](https://playnite.link) that leverages the official [SteamGridDB API v2](https://www.steamgriddb.com/api/v2) to download covers, backgrounds (heroes), logos, and icons for your game library.
 
-🌐 **Official Showcase & Direct Downloads**: [https://playnite.goover.dev/](https://playnite.goover.dev/)  
-[GitHub Repository](https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG) | [Issue Tracker](https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG/issues) | [Discord](https://dsc.gg/goover)
+🌐 **Official Showcase & Direct Downloads**: [https://niteforge.dev/](https://niteforge.dev/)  
+[GitHub Repository](https://github.com/NiteForge/SteamGridDB-Metadata) | [Issue Tracker](https://github.com/NiteForge/SteamGridDB-Metadata/issues) | [Discord](https://dsc.gg/goover)
 
 ---
 
@@ -36,7 +36,7 @@ A metadata provider plugin for [Playnite](https://playnite.link) that leverages 
 
 ## 🚀 Installation
 
-1. Download the latest `.pext` package from the [Releases](https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG/releases) page.
+1. Download the latest `.pext` package from the [Releases](https://github.com/NiteForge/SteamGridDB-Metadata/releases) page.
 2. Drag and drop the downloaded file onto the Playnite window or open Playnite **Settings** -> **Add-ons** -> **Install from file**.
 3. Restart Playnite when prompted.
 
@@ -62,7 +62,7 @@ A SteamGridDB API key is **required** to fetch artwork.
 
 ### Build Steps
 ```bash
-git clone https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG.git
+git clone https://github.com/NiteForge/SteamGridDB-Metadata.git
 cd Playnite-SteamGridDBMetadataNG
 dotnet restore
 dotnet build -c Release
@@ -74,7 +74,7 @@ The compiled extension `.dll` and assets will be generated in `SGDBMetadata/bin/
 
 ## 📄 License & Credits
 
-- Maintained by **[gOOvER](https://playnite.goover.dev)**
+- Maintained by **[gOOvER](https://niteforge.dev)**
 - Originally created by **cooperate**
 - Artwork provided via the [SteamGridDB API](https://www.steamgriddb.com/api/v2)
 - Licensed under the terms of the original project license.

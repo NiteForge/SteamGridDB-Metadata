@@ -1,5 +1,5 @@
 Id: SteamGridDB_Playnite_Metadata
-Name: SteamGridDB Metadata Provider NG
+Name: SteamGridDB Metadata Reforged
 Author: gOOvER
 Version: 2.0.0
 Module: SGDBMetadata.dll
@@ -7,6 +7,6 @@ Type: MetadataProvider
 Icon: icon.png
 Links:
   - Name: Website
-    Url: https://playnite.goover.dev
+    Url: https://niteforge.dev
   - Name: GitHub
-    Url: https://github.com/gOOvER/Playnite-SteamGridDBMetadataNG
+    Url: https://github.com/NiteForge/SteamGridDB-Metadata
